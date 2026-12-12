@@ -137,7 +137,7 @@ export default function Home() {
     const message = String(form.get("message") ?? "");
     const subject = encodeURIComponent(`Portfolio inquiry from ${name}`);
     const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
-    window.location.href = `mailto:nikhilgurung103@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:nikhilgurung170@gmail.com?subject=${subject}&body=${body}`;
     setSent(true);
   }
 
